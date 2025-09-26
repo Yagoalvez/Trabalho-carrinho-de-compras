@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Carrinho de Compras - Avaliação N1</title>
+</head>
+<body>
+
+    <h1>Loja Virtual</h1>
+    <hr>
+
+    <h2>Produtos Disponíveis</h2>
+    <input type="text" id="busca" placeholder="Buscar produto por nome...">
+    <button onclick="buscarProduto()">Buscar</button>
+    <div id="produtos-disponiveis">
+        </div>
+    <hr>
+
+    <h2>Meu Carrinho</h2>
+    <div id="carrinho-itens">
+        </div>
+    <h3 id="valor-total">Total: R$ 0.00</h3>
+    <button onclick="finalizarCompra()">Finalizar Compra</button>
+    <hr>
+    
+    <h2>Resumo da Compra</h2>
+    <div id="resumo-pedido">
+        </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
